@@ -10,13 +10,13 @@ Newest first within each category. Public repos only.
 
 #### Effect & TypeScript
 
-| Project                     | Description                                                                                     |
-| --------------------------- | ----------------------------------------------------------------------------------------------- |
-| ☕ **[effect-coffee-shop]** | Effect-powered coffee ordering app exploring Onion Architecture                                 |
-| 🎞️ **[distilled-tmdb]**     | Protocol-based Effect SDK for the TMDB API                                                      |
-| 📜 **[effect-history]**     | A visual history of Effect — the TypeScript library for building robust, type-safe applications |
-| 📚 **[book-effect]**        | Effect-powered API SDK for book metadata APIs                                                   |
-| 🎬 **[movie-effect]**       | Effect-powered API SDK for movie and TV metadata APIs                                           |
+| Project                     | Description                                                                                         |
+| --------------------------- | --------------------------------------------------------------------------------------------------- |
+| ☕ **[effect-coffee-shop]** | Event-sourced coffee shop on Effect and Cloudflare, with passkey sign-in and an on-device assistant |
+| 🎞️ **[distilled-tmdb]**     | Protocol-based Effect SDK for the TMDB API                                                          |
+| 📜 **[effect-history]**     | A visual history of Effect — the TypeScript library for building robust, type-safe applications     |
+| 📚 **[book-effect]**        | Effect-powered API SDK for book metadata APIs                                                       |
+| 🎬 **[movie-effect]**       | Effect-powered API SDK for movie and TV metadata APIs                                               |
 
 #### Agents & MCP
 
@@ -25,14 +25,21 @@ Newest first within each category. Public repos only.
 | 🧲 **[academictorrents-mcp-rs]** | Rust MCP server for Academic Torrents discovery      |
 | 🤖 **[awesome-ai]**              | A personal, categorized index of starred AI projects |
 
+#### Blood
+
+| Project             | Description                                                                            |
+| ------------------- | -------------------------------------------------------------------------------------- |
+| 🐕 **[bloodhound]** | Modified fork of Matt Croydon's OpenTelemetry viewer, adding trace search by attribute |
+| 🌋 **[blood-pele]** | Mermaid-to-SVG renderer written from scratch, with a CLI and browser viewer            |
+
 #### Other
 
-| Project              | Description                                                     |
-| -------------------- | --------------------------------------------------------------- |
-| 📝 **[selfdoc]**     | A document that edits itself — MDX where the page is the editor |
-| 🗺️ **[geohints]**    | GeoGuessr hints/clues built with Qwik                           |
-| 🏠 **[dotfiles]**    | Nix/Home-Manager + Chezmoi                                      |
-| 📚 **[tufte-typst]** | Typst template inspired by Edward Tufte's elegant book styles   |
+| Project              | Description                                                                   |
+| -------------------- | ----------------------------------------------------------------------------- |
+| 🌳 **[pantree]**     | Helps food banks match near-date food with pantries and catch order conflicts |
+| 📝 **[selfdoc]**     | A document that edits itself — MDX where the page is the editor               |
+| 🗺️ **[geohints]**    | GeoGuessr hints/clues built with Qwik                                         |
+| 📚 **[tufte-typst]** | Typst template inspired by Edward Tufte's elegant book styles                 |
 
 ### Upcoming
 
@@ -44,9 +51,10 @@ Newest first within each category. Public repos only.
 
 ### Demos
 
-| Project                                | Description                           |
-| -------------------------------------- | ------------------------------------- |
-| 🌐 **[materialized-translations-poc]** | Real-time materialized views for i18n |
+| Project                                | Description                            |
+| -------------------------------------- | -------------------------------------- |
+| ⚡ **[temporal-saga-grpc]**            | Distributed sagas with Temporal + gRPC |
+| 🌐 **[materialized-translations-poc]** | Real-time materialized views for i18n  |
 
 <details>
 <summary>Archived</summary>
@@ -75,7 +83,6 @@ Newest first within each category. Public repos only.
 | 🔀 **[buf-vanguard-rest]**                                                     | GraphQL, REST, gRPC from Protobuf                                              |
 | 📬 **[react-email-server]**                                                    | gRPC API for React Email templates                                             |
 | 📺 **[roku_cli]**                                                              | Rust CLI for controlling Roku TV                                               |
-| ⚡ **[temporal-saga-grpc]**                                                    | Distributed sagas with Temporal + gRPC                                         |
 | 🚀 **[api-go-template]**                                                       | Bootstrap a Go + gRPC + Buf repo                                               |
 | 🗺️ **[api-dispatch]**                                                          | Traffic-aware dispatch server                                                  |
 | 📊 **[go-dgraph-starter]**                                                     | gRPC, GraphQL, Dgraph, Redis, NextJS                                           |
@@ -97,12 +104,13 @@ Newest first within each category. Public repos only.
 [api-go-template]: https://github.com/kevinmichaelchen/api-go-template
 [awesome-ai]: https://github.com/kevinmichaelchen/awesome-ai
 [bird-rs]: https://github.com/kevinmichaelchen/bird-rs
+[blood-pele]: https://github.com/kevinmichaelchen/blood-pele
+[bloodhound]: https://github.com/kevinmichaelchen/bloodhound
 [book-effect]: https://github.com/kevinmichaelchen/book-effect
 [buf-vanguard-rest]: https://github.com/kevinmichaelchen/buf-vanguard-rest
 [cedar-agent-go-sdk]: https://github.com/kevinmichaelchen/cedar-agent-go-sdk
 [cel-typescript]: https://github.com/kevinmichaelchen/cel-typescript
 [distilled-tmdb]: https://github.com/kevinmichaelchen/distilled-tmdb
-[dotfiles]: https://github.com/kevinmichaelchen/dotfiles
 [effect-coffee-shop]: https://github.com/kevinmichaelchen/effect-coffee-shop
 [effect-history]: https://github.com/kevinmichaelchen/effect-history
 [geohints]: https://github.com/kevinmichaelchen/geohints
@@ -112,6 +120,7 @@ Newest first within each category. Public repos only.
 [materialized-translations-poc]: https://github.com/kevinmichaelchen/materialized-translations-poc
 [movie-effect]: https://github.com/kevinmichaelchen/movie-effect
 [pageindex-rs]: https://github.com/kevinmichaelchen/pageindex-rs
+[pantree]: https://github.com/kevinmichaelchen/pantree
 [perplexity-opencode]: https://github.com/kevinmichaelchen/perplexity-opencode
 [permissura]: https://github.com/kevinmichaelchen/permissura
 [pg-sequin-cdc-demo]: https://github.com/kevinmichaelchen/pg-sequin-cdc-demo
