@@ -13,6 +13,7 @@ Tools written in the Blood programming language.
 | 🐕 **[bloodhound]**     | Modified fork of Matt Croydon's OpenTelemetry viewer, adding trace search by attribute |
 | 🩸 **[blood-tailcall]** | Experimental GraphQL server that runs Tailcall configurations, written from scratch    |
 | 🌋 **[blood-pele]**     | Mermaid-to-SVG renderer written from scratch, with a CLI and browser viewer            |
+| 📈 **[blood-flint]**    | SVG chart renderer for a subset of Flint's JSON spec, written from scratch             |
 
 ### More
 
@@ -120,6 +121,7 @@ Tools written in the Blood programming language.
 [api-go-template]: https://github.com/kevinmichaelchen/api-go-template
 [awesome-ai]: https://github.com/kevinmichaelchen/awesome-ai
 [bird-rs]: https://github.com/kevinmichaelchen/bird-rs
+[blood-flint]: https://github.com/kevinmichaelchen/blood-flint
 [blood-pele]: https://github.com/kevinmichaelchen/blood-pele
 [blood-tailcall]: https://github.com/kevinmichaelchen/blood-tailcall
 [bloodhound]: https://github.com/kevinmichaelchen/bloodhound
