@@ -4,11 +4,20 @@ Staff engineer building developer tools, distributed systems, and games.
 
 > Keeping up with agents and agentic software engineering.
 
-### Current Projects
+### 🩸 Blood
 
-Newest first within each category. Public repos only.
+Tools written in the Blood programming language.
 
-#### Effect & TypeScript
+| Project                 | Description                                                                            |
+| ----------------------- | -------------------------------------------------------------------------------------- |
+| 🐕 **[bloodhound]**     | Modified fork of Matt Croydon's OpenTelemetry viewer, adding trace search by attribute |
+| 🩸 **[blood-tailcall]** | Experimental GraphQL server that runs Tailcall configurations, written from scratch    |
+| 🌋 **[blood-pele]**     | Mermaid-to-SVG renderer written from scratch, with a CLI and browser viewer            |
+
+### More
+
+<details>
+<summary>Effect &amp; TypeScript</summary>
 
 | Project                     | Description                                                                                         |
 | --------------------------- | --------------------------------------------------------------------------------------------------- |
@@ -18,21 +27,20 @@ Newest first within each category. Public repos only.
 | 📚 **[book-effect]**        | Effect-powered API SDK for book metadata APIs                                                       |
 | 🎬 **[movie-effect]**       | Effect-powered API SDK for movie and TV metadata APIs                                               |
 
-#### Agents & MCP
+</details>
+
+<details>
+<summary>Agents &amp; MCP</summary>
 
 | Project                          | Description                                          |
 | -------------------------------- | ---------------------------------------------------- |
 | 🧲 **[academictorrents-mcp-rs]** | Rust MCP server for Academic Torrents discovery      |
 | 🤖 **[awesome-ai]**              | A personal, categorized index of starred AI projects |
 
-#### Blood
+</details>
 
-| Project             | Description                                                                            |
-| ------------------- | -------------------------------------------------------------------------------------- |
-| 🐕 **[bloodhound]** | Modified fork of Matt Croydon's OpenTelemetry viewer, adding trace search by attribute |
-| 🌋 **[blood-pele]** | Mermaid-to-SVG renderer written from scratch, with a CLI and browser viewer            |
-
-#### Other
+<details>
+<summary>Other</summary>
 
 | Project              | Description                                                                   |
 | -------------------- | ----------------------------------------------------------------------------- |
@@ -41,7 +49,10 @@ Newest first within each category. Public repos only.
 | 🗺️ **[geohints]**    | GeoGuessr hints/clues built with Qwik                                         |
 | 📚 **[tufte-typst]** | Typst template inspired by Edward Tufte's elegant book styles                 |
 
-### Upcoming
+</details>
+
+<details>
+<summary>Upcoming</summary>
 
 | Project                | Description                                 |
 | ---------------------- | ------------------------------------------- |
@@ -49,12 +60,17 @@ Newest first within each category. Public repos only.
 | 🏋️ **CrossFit WOD AI** | AI-powered workout database and recommender |
 | 🏢 **Gym Management**  | AI-powered gym management software          |
 
-### Demos
+</details>
+
+<details>
+<summary>Demos</summary>
 
 | Project                                | Description                            |
 | -------------------------------------- | -------------------------------------- |
 | ⚡ **[temporal-saga-grpc]**            | Distributed sagas with Temporal + gRPC |
 | 🌐 **[materialized-translations-poc]** | Real-time materialized views for i18n  |
+
+</details>
 
 <details>
 <summary>Archived</summary>
@@ -105,6 +121,7 @@ Newest first within each category. Public repos only.
 [awesome-ai]: https://github.com/kevinmichaelchen/awesome-ai
 [bird-rs]: https://github.com/kevinmichaelchen/bird-rs
 [blood-pele]: https://github.com/kevinmichaelchen/blood-pele
+[blood-tailcall]: https://github.com/kevinmichaelchen/blood-tailcall
 [bloodhound]: https://github.com/kevinmichaelchen/bloodhound
 [book-effect]: https://github.com/kevinmichaelchen/book-effect
 [buf-vanguard-rest]: https://github.com/kevinmichaelchen/buf-vanguard-rest
